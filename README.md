@@ -33,6 +33,19 @@
 > - [Inference engine documentation](https://github.com/snegoviol/ensam3d-lib/blob/main/docs/ensam3d_inference/README.md)
 > - [Service documentation](docs/README.md)
 
+> [!IMPORTANT]  
+> **Archive Notice**
+>
+> This repository is no longer actively maintained and is preserved in its current state for archival, academic, and reference purposes.
+>
+> The project was developed as part of a Bachelor's thesis on production-ready, scalable 3D human pose estimation. Its implementation, architectural decisions, and technical documentation represent the final state of the corresponding thesis work.
+>
+> Following the thesis defense, subsequent commits were primarily limited to documentation-related improvements, including presentation, formatting, and structural refinements, without introducing significant changes to the underlying implementation.
+>
+> The repository is now being archived to preserve the completed work in its current form. Rather than continuing to maintain and periodically revise an already completed project, I have decided to direct my development efforts towards other projects.
+>
+> The repository will remain publicly available for anyone interested in exploring its implementation, architectural decisions, and engineering practices. In particular, it may serve as a practical reference for designing distributed Python systems, orchestrating CPU-bound workloads, building reproducible development environments, containerizing applications, and developing production-oriented machine learning inference pipelines.
+
 <!--    
     ================================================================================================
 -->
